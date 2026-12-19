@@ -1,0 +1,16 @@
+name: Workflow 3.1
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  ej31:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar codigo
+        uses: actions/checkout@v7
+      - name: Instalar pytest
+        uses: pytest test.py
