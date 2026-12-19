@@ -13,4 +13,6 @@ jobs:
       - name: Descargar codigo
         uses: actions/checkout@v7
       - name: Instalar pytest
-        uses: pytest test.py
+        run: pip install pytest
+      - name: Utilizar pytest
+        run: pytest test.py
